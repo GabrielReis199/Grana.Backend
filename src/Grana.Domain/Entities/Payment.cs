@@ -1,0 +1,1 @@
+namespace Grana.Domain.Entities;
