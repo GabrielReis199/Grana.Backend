@@ -1,6 +1,16 @@
 @host = http://localhost:0000
 
-GET {{host}}/weatherforecast/
-Accept: application/json
+### Criar um pagamento
+POST {{host}}/api/payments
+Content-Type: application/json
 
-###
+{
+  "categoryId": 0,
+  "description": "",
+  "value": 0,
+  "paymentMethodId": 0
+}
+
+### Buscar todos os pagamentos
+GET {{host}}/api/payments
+Accept: application/json
