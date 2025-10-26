@@ -1,4 +1,11 @@
+using Grana.Infra;
+using Microsoft.EntityFrameworkCore;
+
 var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseSqlite("Data Source=../Grana.Infra/Grana.db")
+);
 
 var app = builder.Build();
 
